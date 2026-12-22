@@ -1,127 +1,127 @@
 {
-  "updatedAt": "2026-12-21 14:55",
+  "updatedAt": "2026-12-22 15:19",
   "days": 30,
   "currency": "CNY",
   "index": [
     {
-      "date": "11-19",
+      "date": "11-20",
       "value": 100
     },
     {
-      "date": "11-20",
-      "value": 99.9
-    },
-    {
       "date": "11-21",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "11-22",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "11-23",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "11-24",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "11-25",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "11-26",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "11-27",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "11-28",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "11-29",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "11-30",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-02",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-03",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-04",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-05",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-06",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-07",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-08",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-09",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-10",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-12",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-13",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-14",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-16",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-17",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-18",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-19",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-20",
-      "value": 99.9
+      "value": 100
     },
     {
       "date": "12-21",
-      "value": 99.9
+      "value": 100
+    },
+    {
+      "date": "12-22",
+      "value": 100
     }
   ],
   "products": [
@@ -155,10 +155,6 @@
           "inStock": true,
           "history": [
             {
-              "date": "11-19",
-              "price": 186.15
-            },
-            {
               "date": "11-20",
               "price": 186.15
             },
@@ -272,6 +268,10 @@
             },
             {
               "date": "12-21",
+              "price": 186.15
+            },
+            {
+              "date": "12-22",
               "price": 186.15
             }
           ]
@@ -285,15 +285,11 @@
           "sales": "8万+",
           "rating": 4.9,
           "finalPrice": 182.78,
-          "min30": 181.37,
+          "min30": 182.78,
           "max30": 182.78,
           "change": 0,
           "inStock": true,
           "history": [
-            {
-              "date": "11-19",
-              "price": 181.37
-            },
             {
               "date": "11-20",
               "price": 182.78
@@ -408,6 +404,10 @@
             },
             {
               "date": "12-21",
+              "price": 182.78
+            },
+            {
+              "date": "12-22",
               "price": 182.78
             }
           ]
@@ -422,14 +422,10 @@
           "rating": 4.8,
           "finalPrice": 170,
           "min30": 170,
-          "max30": 170.72,
+          "max30": 170,
           "change": 0,
           "inStock": true,
           "history": [
-            {
-              "date": "11-19",
-              "price": 170.72
-            },
             {
               "date": "11-20",
               "price": 170
@@ -544,6 +540,10 @@
             },
             {
               "date": "12-21",
+              "price": 170
+            },
+            {
+              "date": "12-22",
               "price": 170
             }
           ]
@@ -575,14 +575,10 @@
           "rating": 4.8,
           "finalPrice": 27.95,
           "min30": 27.95,
-          "max30": 28.17,
+          "max30": 27.95,
           "change": 0,
           "inStock": true,
           "history": [
-            {
-              "date": "11-19",
-              "price": 28.17
-            },
             {
               "date": "11-20",
               "price": 27.95
@@ -697,6 +693,10 @@
             },
             {
               "date": "12-21",
+              "price": 27.95
+            },
+            {
+              "date": "12-22",
               "price": 27.95
             }
           ]
@@ -710,15 +710,11 @@
           "sales": "30万+",
           "rating": 4.8,
           "finalPrice": 31.37,
-          "min30": 31.14,
+          "min30": 31.37,
           "max30": 31.37,
           "change": 0,
           "inStock": true,
           "history": [
-            {
-              "date": "11-19",
-              "price": 31.14
-            },
             {
               "date": "11-20",
               "price": 31.37
@@ -833,6 +829,10 @@
             },
             {
               "date": "12-21",
+              "price": 31.37
+            },
+            {
+              "date": "12-22",
               "price": 31.37
             }
           ]
@@ -864,14 +864,10 @@
           "rating": 4.9,
           "finalPrice": 9799,
           "min30": 9799,
-          "max30": 9816.82,
+          "max30": 9799,
           "change": 0,
           "inStock": true,
           "history": [
-            {
-              "date": "11-19",
-              "price": 9816.82
-            },
             {
               "date": "11-20",
               "price": 9799
@@ -986,6 +982,10 @@
             },
             {
               "date": "12-21",
+              "price": 9799
+            },
+            {
+              "date": "12-22",
               "price": 9799
             }
           ]
@@ -1016,14 +1016,10 @@
           "rating": 4.9,
           "finalPrice": 5068,
           "min30": 5068,
-          "max30": 5098.41,
+          "max30": 5068,
           "change": 0,
           "inStock": true,
           "history": [
-            {
-              "date": "11-19",
-              "price": 5098.41
-            },
             {
               "date": "11-20",
               "price": 5068
@@ -1138,6 +1134,10 @@
             },
             {
               "date": "12-21",
+              "price": 5068
+            },
+            {
+              "date": "12-22",
               "price": 5068
             }
           ]
@@ -1152,14 +1152,10 @@
           "rating": 4.8,
           "finalPrice": 4999,
           "min30": 4999,
-          "max30": 5013.91,
+          "max30": 4999,
           "change": 0,
           "inStock": true,
           "history": [
-            {
-              "date": "11-19",
-              "price": 5013.91
-            },
             {
               "date": "11-20",
               "price": 4999
@@ -1274,6 +1270,10 @@
             },
             {
               "date": "12-21",
+              "price": 4999
+            },
+            {
+              "date": "12-22",
               "price": 4999
             }
           ]
